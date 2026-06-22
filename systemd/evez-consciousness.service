@@ -1,0 +1,12 @@
+[Unit]
+Description=EVEZ consciousness
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/evez/services/consciousness_engine.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=evez-firmament.target

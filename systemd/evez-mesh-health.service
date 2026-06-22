@@ -1,0 +1,12 @@
+[Unit]
+Description=EVEZ mesh-health
+After=network.target evez-spine.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/evez/services/mesh_health.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=evez-firmament.target

@@ -1,0 +1,6 @@
+[Unit]
+Description=EVEZ Firmament — All Services
+Wants=evez-spine.service evez-consciousness.service evez-daw.service evez-voice.service evez-cross-domain.service evez-invariance.service evez-mesh-health.service evez-gateway.service
+
+[Install]
+WantedBy=multi-user.target

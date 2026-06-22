@@ -1,0 +1,12 @@
+[Unit]
+Description=EVEZ daw
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/evez/services/daw_agent.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=evez-firmament.target

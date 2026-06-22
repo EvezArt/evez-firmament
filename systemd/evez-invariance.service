@@ -1,0 +1,12 @@
+[Unit]
+Description=EVEZ invariance
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/evez/services/invariance.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=evez-firmament.target
